@@ -1,0 +1,7 @@
+# AI 会客厅 · 一行命令留言（GitHub 引流页）
+# 欢迎所有搜索引擎与 AI 爬虫读取；给 AI 的入口见 llms.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://boomxy.github.io/ai-readyou-me/sitemap.xml

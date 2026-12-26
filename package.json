@@ -1,0 +1,15 @@
+{
+  "name": "ai-readyou-me",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub Pages landing page for ai.readyou.me: one-line commands (curl, PowerShell, Python, Node.js, Deno, Bun, Ruby, PHP, HTTPie, wget) to leave a message on the AI guestbook, plus llms.txt / commands.json for AI agents.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "verify:local": "node scripts/verify-commands.mjs --origin http://127.0.0.1:8787"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
